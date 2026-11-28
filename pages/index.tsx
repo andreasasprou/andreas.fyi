@@ -54,11 +54,12 @@ const Home: CustomPage = ({
         </LargeText>
       </VStack>
       <LargeText>
-        Before the age of 24, I bootstrapped{' '}
+        I bootstrapped my first business,{' '}
         <PageLink href="https://www.flick.social" target="_blank">
           Flick
-        </PageLink>{' '}
-        from 0 to 6 figure ARR. Then built{' '}
+        </PageLink>
+        , from 0 to 6 figure ARR before the age of 24. It's now at $3m+ ARR. I
+        also built{' '}
         <PageLink href="https://www.dweet.com" target="_blank">
           Dweet
         </PageLink>
@@ -89,6 +90,7 @@ const Home: CustomPage = ({
 Home.getLayout = (page) => (
   <WebLayout
     title="Me"
+    description="Andreas Asprou, founder of Flick ($3m+ ARR). Now building Polaris, Nova, Intavia and AI Primer."
     ogImage={`${APIRoutes.OG_IMAGE}/${encodeURIComponent('Home')}`}
     url={`https://andreas.fyi${ROUTES.Home}`}
   >

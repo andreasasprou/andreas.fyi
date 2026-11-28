@@ -16,12 +16,14 @@ interface WebLayoutProps extends StyleProps {
 
 export function WebLayout({
   title,
-  description = '',
+  description: descriptionProp,
   children,
   url,
   ogImage,
   className,
 }: WebLayoutProps) {
+  const description = descriptionProp || 'Andreas Asprou.';
+
   return (
     <div
       className={classNames(
@@ -31,7 +33,7 @@ export function WebLayout({
     >
       <NextSeo
         title={`${title} - Andreas Asprou`}
-        description={description ?? 'Andreas Asprou.'}
+        description={description}
         twitter={{
           handle: '@andyasprou',
           site: '@andyasprou',
